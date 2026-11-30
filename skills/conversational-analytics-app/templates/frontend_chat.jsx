@@ -1,7 +1,7 @@
 // Minimal chat UI for the Conversational Analytics backend's /chat SSE endpoint.
-// See ../reference/frontend-ux.md for the full component checklist (data
+// See ../references/frontend-ux.md for the full component checklist (data
 // tables, Vega-Lite charts, debug drawer, session sidebar, etc) and
-// ../reference/feedback-capture.md for the star-rating control below.
+// ../references/feedback-capture.md for the star-rating control below.
 import { useState } from "react";
 import Feedback from "./frontend_feedback.jsx";
 import DataTable from "./frontend_data_table.jsx";
@@ -11,7 +11,7 @@ const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "http://localhost:8080";
 // Tags feedback submissions to a browser tab session — this template's
 // backend is stateless (see backend_sse_relay.py), so it isn't sent to
 // /chat itself. Pair with ChatRequest.conversation_reference (see
-// ../reference/data-agent-context.md) if you want multi-turn context too.
+// ../references/data-agent-context.md) if you want multi-turn context too.
 const sessionId = crypto.randomUUID();
 
 export default function Chat() {

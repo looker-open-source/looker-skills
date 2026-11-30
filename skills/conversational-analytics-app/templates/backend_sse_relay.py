@@ -1,12 +1,12 @@
 # Minimal FastAPI backend relaying Conversational Analytics API chat streams over SSE.
-# Adapt this rather than generating from scratch. See ../reference/data-agent-context.md
-# and ../reference/backend-deployment.md for the full architecture behind this.
+# Adapt this rather than generating from scratch. See ../references/data-agent-context.md
+# and ../references/backend-deployment.md for the full architecture behind this.
 #
 # This example uses a persistent DataAgent with a stateless conversation
 # (no conversation_reference). To switch to stateful history, create a
 # Conversation once via DataChatServiceClient.create_conversation() and pass
 # ChatRequest.conversation_reference instead — see the "Conversation state"
-# section in reference/data-agent-context.md.
+# section in references/data-agent-context.md.
 import json
 import os
 from datetime import datetime, timezone
@@ -20,7 +20,7 @@ PROJECT_ID = os.environ["PROJECT_ID"]
 LOCATION = os.environ.get("LOCATION", "global")
 DATA_AGENT_NAME = os.environ["DATA_AGENT_NAME"]
 FRONTEND_ORIGIN = os.environ.get("FRONTEND_ORIGIN", "*")
-# Table must already exist — see ../reference/feedback-capture.md for the DDL.
+# Table must already exist — see ../references/feedback-capture.md for the DDL.
 FEEDBACK_TABLE = os.environ.get("FEEDBACK_TABLE", f"{PROJECT_ID}.analytics.feedback")
 
 app = FastAPI()
@@ -59,9 +59,9 @@ async def chat(request: Request):
     return StreamingResponse(event_stream(), media_type="text/event-stream")
 
 
-# 5-star + comment feedback capture — see ../reference/feedback-capture.md.
+# 5-star + comment feedback capture — see ../references/feedback-capture.md.
 # Keyed by a client-generated turn_id, not the API's own messageId (which is
-# unreliable — see ../reference/api-quirks-and-events.md).
+# unreliable — see ../references/api-quirks-and-events.md).
 @app.post("/feedback")
 async def feedback(request: Request):
     body = await request.json()

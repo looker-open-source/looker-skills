@@ -1,6 +1,6 @@
 // Renders one Conversational Analytics `DataMessage.result` as an HTML
-// table with a "Download CSV" button. See ../reference/frontend-ux.md
-// ("Data table & CSV export") and ../reference/api-quirks-and-events.md
+// table with a "Download CSV" button. See ../references/frontend-ux.md
+// ("Data table & CSV export") and ../references/api-quirks-and-events.md
 // (the "Data" message type) for the verified shape of `result`.
 //
 // Pass the `result` object as-is from a stream message where
@@ -19,7 +19,7 @@ export default function DataTable({ result }) {
     const csv = [header, ...rows].map((r) => r.join(",")).join("\r\n");
 
     // Leading BOM so Excel opens UTF-8 (accented characters, etc) correctly.
-    const blob = new Blob(["﻿" + csv], { type: "text/csv;charset=utf-8;" });
+    const blob = new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8;" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
