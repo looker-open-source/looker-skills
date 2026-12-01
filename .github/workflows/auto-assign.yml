@@ -42,6 +42,8 @@ jobs:
         with:
           client-id: ${{ vars.AUTO_ASSIGN_APP_CLIENT_ID }}
           private-key: ${{ secrets.AUTO_ASSIGN_APP_PRIVATE_KEY }}
+          # Org-only app scoped strictly to permission-members: read (no repo permissions).
+          owner: ${{ github.repository_owner }} # zizmor: ignore[github-app]
           permission-members: read
 
       - name: Select looker-devrel member (round-robin)
