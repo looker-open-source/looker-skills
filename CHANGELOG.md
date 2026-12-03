@@ -1,5 +1,38 @@
 # Changelog
 
+## [0.5.0](https://github.com/looker-open-source/looker-skills/compare/looker-skills-v0.4.0...looker-skills-v0.5.0) (2026-12-03)
+
+
+### Features
+
+* add complete LookML view for users ([680a21e](https://github.com/looker-open-source/looker-skills/commit/680a21e9275df352c524d56c17c7ad2061d8cbf3))
+* **skills:** add create-looker-viz generator skill and examples ([3b15374](https://github.com/looker-open-source/looker-skills/commit/3b1537479c18242057944be79a3684df4d37132f))
+* **skills:** add Looker & BigQuery 3-pillar healthcheck skills and Transcriber rubric ([766037d](https://github.com/looker-open-source/looker-skills/commit/766037d03a2440c232f072d0de0d28b5266c5179))
+* **skills:** add looker-architect master developer skill ([17a42f3](https://github.com/looker-open-source/looker-skills/commit/17a42f3bdeab9b232d4ecb02fb40dfa2fe524884))
+* **skills:** add looker-audit skill for instance performance and health checks ([e8a8ede](https://github.com/looker-open-source/looker-skills/commit/e8a8edee50890df87a654f9a92afff5404ed99ca))
+* **skills:** add looker-ca-agent-create and looker-ca-agent-optimize skills ([#43](https://github.com/looker-open-source/looker-skills/issues/43)) ([7d77ba7](https://github.com/looker-open-source/looker-skills/commit/7d77ba75a72a0b32b46891089a668979c4e90a49))
+
+
+### Bug Fixes
+
+* **authenticating-looker-cli:** document SSH port forwarding for remote OAuth ([92107a2](https://github.com/looker-open-source/looker-skills/commit/92107a2c090f70294870a9d47791abd549bf3fc7))
+* **ci:** pass owner to create-github-app-token for org-level installation ([df370c5](https://github.com/looker-open-source/looker-skills/commit/df370c58b75c2b07e244316d6c836682c20374aa))
+* **create-looker-viz:** address PR review feedback on templates, CLI, and SKILL.md ([db4c77d](https://github.com/looker-open-source/looker-skills/commit/db4c77d1515cc576a23fc2b29f6dca472c25fbbf))
+* **create-looker-viz:** elevate and clarify critical Looker API syntax ([e385e8f](https://github.com/looker-open-source/looker-skills/commit/e385e8f21b79e6742b12937789c5a9da37144dfc))
+* **create-looker-viz:** enforce strict behavioral constraints for planning and refactoring ([b45468f](https://github.com/looker-open-source/looker-skills/commit/b45468fd8471a7e82a1725182982c154f80c9cdc))
+* **looker-custom-viz:** incorporate Round-2 parallel & adversarial evaluation fixes ([27e4bef](https://github.com/looker-open-source/looker-skills/commit/27e4bef02699cd510d1f74bd3fdf922521944dc9))
+* **looker-healthcheck:** fix broken looker-cli download URL in CI workflow ([793b329](https://github.com/looker-open-source/looker-skills/commit/793b32950546c856362cb4107119489e48a64a11))
+* **looker-healthcheck:** fix lookmlmodel and health vacuum CLI commands ([1c986d3](https://github.com/looker-open-source/looker-skills/commit/1c986d3be1c6d5f076e320bf64f4b691b033e666))
+* **looker-performance-optimizer:** use sql_trigger instead of sql_trigger_value for datagroups ([c2f6843](https://github.com/looker-open-source/looker-skills/commit/c2f6843177e13b65cb5d961a897af506119715f1))
+* **lookml-reviewer:** flag wildcard view includes in model files and explicit join relationships ([3dccb1b](https://github.com/looker-open-source/looker-skills/commit/3dccb1b1d3ef29b2fb3c647b716bb2e67c537315))
+* **skills:** correct incremental PDT syntax and the cold-start protocol ([eae35c2](https://github.com/looker-open-source/looker-skills/commit/eae35c2d5cec2e4168687b338483e0426d02bfb1))
+* **skills:** read BigQuery query plans from the job, not via EXPLAIN ([ee3a231](https://github.com/looker-open-source/looker-skills/commit/ee3a2319f75cbf74046fec51e2b5b81f46807a14))
+* **skills:** read the plan of the job that already ran first ([6e64295](https://github.com/looker-open-source/looker-skills/commit/6e6429543f0c2ee52d94de2480b2ca33022755ea))
+* **skills:** resolve BigQuery INFORMATION_SCHEMA, looker-cli, system__activity, and SDT routing issues in PR [#44](https://github.com/looker-open-source/looker-skills/issues/44) ([d474c75](https://github.com/looker-open-source/looker-skills/commit/d474c750128a3c7fd186606330e939a1fcf80d2c))
+* **skills:** treat the PoP date filter as a half-open range ([4b8b8e6](https://github.com/looker-open-source/looker-skills/commit/4b8b8e6d687c32ac1f0186f031661dc69dc372dd))
+* **skills:** use validate_project as the MCP LookML validation step ([690a535](https://github.com/looker-open-source/looker-skills/commit/690a5359a1a7623d6a81b6f4bc8f9e1f28f0bc15))
+* **using-looker-cli:** use positional args for session update and api payloads ([1d9fa61](https://github.com/looker-open-source/looker-skills/commit/1d9fa613958a1873263d4fcf15988842a32689c2))
+
 ## [0.4.0](https://github.com/looker-open-source/looker-skills/compare/looker-skills-v0.3.0...looker-skills-v0.4.0) (2026-07-23)
 
 
